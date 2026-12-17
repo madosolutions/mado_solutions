@@ -592,8 +592,10 @@
       .header-controls { border-inline-start: 0; padding-inline-start: 0; }
       .services-grid, .plans, .examples-grid, .two-examples, .bundles-grid, .checks { grid-template-columns: 1fr; }
     }
-  </style>
-</head>
+  
+.studio-intro{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.studio-note{font-size:13px;color:#bfdbfe;border:1px solid #53749b;border-radius:12px;padding:10px;white-space:nowrap}.studio{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:22px;padding:clamp(16px,3vw,30px);position:relative;z-index:2}.studio h2{font-size:25px;line-height:1.4;margin:12px 0}.studio p{color:var(--muted);font-size:14px;margin:0 0 12px}.studio-progress{display:flex;gap:6px;margin:8px 0 18px}.studio-progress span{flex:1;height:4px;background:var(--border);border-radius:5px}.studio-progress span.on{background:var(--primary)}.goal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.goal{font:inherit;text-align:start;color:var(--text);background:var(--card-alt);border:1px solid var(--border);border-radius:14px;padding:15px;cursor:pointer;display:flex;align-items:center;gap:12px}.goal:hover,.goal:focus-visible{border-color:var(--primary);background:var(--soft)}.goal strong{display:block;font-size:15px}.goal small{display:block;color:var(--muted);font-size:12px}.goal-icon{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:11px;background:var(--soft);color:var(--primary);font-size:22px}.studio label{display:block;font-size:13px;font-weight:800;margin:12px 0 5px}.studio input,.studio textarea,.studio select{width:100%;font:inherit;color:var(--text);background:var(--card-alt);border:1px solid var(--border);border-radius:10px;padding:10px;min-width:0}.studio textarea{resize:vertical}.studio input[type=color]{height:44px;padding:4px}.studio-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.studio-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.studio-result{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.studio-preview{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card-alt);margin-top:14px}.preview-top{padding:10px 14px;background:#101d32;color:#fff;font-size:12px;display:flex;justify-content:space-between}.preview-body{padding:18px}.preview-banner{padding:25px 18px;border-radius:12px;color:#fff;background:linear-gradient(125deg,#101d32,var(--preview-accent,#2563eb));margin-bottom:12px}.preview-banner h3{font-size:23px;overflow-wrap:anywhere}.preview-banner p{color:#fff}.preview-products{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.preview-tile{padding:12px;border:1px solid var(--border);border-radius:10px;overflow-wrap:anywhere}.preview-tile strong{display:block}.studio table{min-width:0;table-layout:fixed;overflow-wrap:anywhere}.studio th,.studio td{padding:7px;font-size:12px}.studio-summary{padding:16px;background:var(--soft);border-radius:14px;margin:12px 0}.studio .btn:disabled{opacity:.45;cursor:not-allowed}.studio .muted{font-size:12px}.studio-check{display:flex;align-items:center;gap:8px;margin:8px 0}.studio-check input{width:auto}.studio-number{font-size:30px;font-weight:900;color:var(--primary)}.portfolio-art{background:linear-gradient(125deg,#111d30,#b77923);padding:22px;color:#fff;border-radius:12px;margin-bottom:12px}.portfolio-art svg{width:100%;height:100px}.studio .btn-soft{color:var(--primary)}@media(max-width:720px){.studio-intro{display:block}.studio-note{display:inline-block;white-space:normal;margin-bottom:12px}.goal-grid,.studio-fields,.studio-result{grid-template-columns:1fr}.preview-products{grid-template-columns:1fr}.hero{padding:22px 14px}.studio{padding:15px}.studio h2{font-size:21px}}
+.v22-duration,.duration{color:var(--success);font-size:13px;font-weight:700}.mobile-preview{max-width:340px;margin-inline:auto}.v22-matrix{margin-top:24px}</style>
+<style>.compare-proof,.build-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.compare-proof>div,.build-plan{border:1px solid var(--border);border-radius:14px;padding:14px;background:var(--card-alt);color:var(--text);text-align:start}.compare-proof small,.compare-proof strong,.build-plan small,.build-plan strong,.build-plan b,.build-plan span{display:block}.compare-proof small,.build-plan small,.build-plan span{font-size:12px;color:var(--muted)}.compare-proof>div:first-child{border-inline-start:3px solid #dc2626}.compare-proof>div:last-child{border-inline-start:3px solid #059669}.build-plan{cursor:pointer;font-family:inherit}.build-plan b{color:var(--primary);font-size:20px}.build-plan.chosen{border:2px solid var(--primary);background:var(--soft)}@media(max-width:600px){.compare-proof,.build-plans{grid-template-columns:1fr}}</style></head>
 <body>
 
   <canvas id="bg-canvas" aria-hidden="true"></canvas>
@@ -603,7 +605,7 @@
       <a href="#top" class="brand">MADO <span>SOLUTIONS</span></a>
       <div class="header-right">
         <nav class="nav-links" id="navLinks">
-          <a href="#services" data-i18n="navServices">الخدمات</a>
+          <a href="#advisor" id="nav-advisor">ابدأ تجربتك</a><a href="#portfolio" id="nav-portfolio">المعاينات</a><a href="#services" data-i18n="navServices">الخدمات</a>
           <a href="#bundles" data-i18n="navBundles">الباقات المجمعة</a>
           <a href="#about" data-i18n="navAbout">عنّا</a>
           <a class="btn btn-wa" href="https://wa.me/966556158114?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20Mado%20Solutions" target="_blank" rel="noopener" data-i18n="navWa">تواصل واتساب</a>
@@ -620,17 +622,7 @@
   <main class="container" id="top">
 
     <!-- Hero -->
-    <section class="hero">
-      <div class="eyebrow">DIGITAL SOLUTIONS FOR LOCAL BUSINESSES</div>
-      <h1 data-i18n="heroTitle">حلول رقمية تساعد أعمالك على النمو</h1>
-      <p data-i18n="heroDesc">
-        نساعد المنشآت الصغيرة والمحلية على بناء حضور رقمي احترافي، وتطوير المواقع والكتالوجات، وتنظيم البيانات المبعثرة، وتحسين الظهور في Google Maps، وأتمتة المهام اليومية بتكاليف واضحة وحلول عملية.
-      </p>
-      <div class="hero-actions">
-        <a class="btn" href="#services" data-i18n="heroBtn1">استكشف الخدمات التفاعلية</a>
-        <a class="btn btn-wa" href="https://wa.me/966556158114?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20Mado%20Solutions" target="_blank" rel="noopener" data-i18n="heroBtn2">تواصل عبر واتساب</a>
-      </div>
-    </section>
+    <section class="hero" id="advisor"><div class="eyebrow">MADO SOLUTIONS / BUSINESS STUDIO</div><div class="studio-intro"><div><h1 id="studio-title">إيش أكبر تحدي يواجه شغلك الآن؟</h1><p id="studio-desc">اكتشف الحل المناسب، وجرّب نتيجة مخصصة لنشاطك قبل طلب الخدمة.</p></div><div class="studio-note" id="studio-note">تجربة مجانية • بدون تسجيل أو دفع</div></div><div class="studio" id="studio"><div id="studio-progress"></div><div id="studio-content"></div></div><div class="hero-actions" style="margin-top:22px"><a class="btn btn-outline" href="#services" id="studio-skip">أعرف ما أحتاجه، عرض الخدمات والأسعار</a></div></section>
 
     <!-- Interactive Service Cards -->
     <section class="section" id="services">
@@ -753,7 +745,7 @@
             </article>
 
             <article class="plan featured">
-              <span class="badge-featured" data-i18n="mostPopular">الأكثر اختيارًا</span>
+              <span class="badge-featured" data-i18n="mostPopular">الباقة الموصى بها</span>
               <div>
                 <small class="code">WEB-02 | Professional</small>
                 <h3 data-i18n="web2Title">موقع الأعمال التفاعلي</h3>
@@ -796,8 +788,8 @@
                 <tr><td data-i18n="tdPrice">السعر</td><td data-i18n="tdP1">499 ريال</td><td data-i18n="tdP2">799 ريال</td><td data-i18n="tdP3">1,499 ريال</td></tr>
                 <tr><td data-i18n="tdPages">عدد الصفحات</td><td>1</td><td data-i18n="tdUp3">حتى 3</td><td data-i18n="tdUp6">حتى 6</td></tr>
                 <tr><td data-i18n="tdResp">تصميم متجاوب + واتساب وخرائط</td><td>✓</td><td>✓</td><td>✓</td></tr>
-                <tr><td data-i18n="tdCalc">معرض تفاعلي وحاسبة ونموذج تسعير</td><td>—</td><td>✓</td><td>✓</td></tr>
-                <tr><td data-i18n="tdLang">دعم لغتين + ربط Google Sheets</td><td>—</td><td>—</td><td>✓</td></tr>
+                <tr><td data-i18n="tdCalc">معرض تفاعلي وحاسبة ونموذج تسعير</td><td>،</td><td>✓</td><td>✓</td></tr>
+                <tr><td data-i18n="tdLang">دعم لغتين + ربط Google Sheets</td><td>،</td><td>،</td><td>✓</td></tr>
                 <tr><td data-i18n="tdRev">جولات التعديلات</td><td>1</td><td>2</td><td>3</td></tr>
                 <tr><td data-i18n="tdSup">الدعم الفني</td><td data-i18n="td7d">7 أيام</td><td data-i18n="td15d">15 يومًا</td><td data-i18n="td30d">30 يومًا</td></tr>
               </tbody>
@@ -963,7 +955,7 @@
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%82%D8%A9%20Google%20Maps%20Basic%20(149%20%D8%B1%D9%8A%D8%A7%D9%84)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
             <article class="plan featured">
-              <span class="badge-featured" data-i18n="mostPopular">الأكثر اختيارًا</span>
+              <span class="badge-featured" data-i18n="mostPopular">الباقة الموصى بها</span>
               <div>
                 <small class="code">MAP-02 | Professional</small>
                 <h3 data-i18n="map2Title">التحسين الاحترافي</h3>
@@ -1026,7 +1018,7 @@
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D9%84%D9%88%D8%AC%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20CAT-01%20(799%20%D8%B1%D9%8A%D8%A7%D9%84)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
             <article class="plan featured">
-              <span class="badge-featured" data-i18n="mostPopular">الأكثر اختيارًا</span>
+              <span class="badge-featured" data-i18n="mostPopular">الباقة الموصى بها</span>
               <div><small class="code">CAT-02 | Professional</small><h3 data-i18n="cat2Title">الكتالوج الاحترافي</h3><div class="price">1,299 <small data-i18n="sar">ريال</small></div><ul><li data-i18n="cat2f1">حتى 60 منتجًا و10 تصنيفات + سلة طلبات</li><li data-i18n="cat2f2">خيارات المنتجات (لون/حجم/مقاس) والخصومات</li><li data-i18n="cat2f3">جولتان تعديلات + دعم 15 يومًا</li></ul></div>
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D9%84%D9%88%D8%AC%20%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%20CAT-02%20(1,299%20%D8%B1%D9%8A%D8%A7%D9%84)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
@@ -1079,7 +1071,7 @@
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%20DES-01%20(49%20%D8%B1%D9%8A%D8%A7%D9%84)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
             <article class="plan featured">
-              <span class="badge-featured" data-i18n="mostPopular">الأكثر اختيارًا</span>
+              <span class="badge-featured" data-i18n="mostPopular">الباقة الموصى بها</span>
               <div><small class="code">DES-02 | Professional</small><h3 data-i18n="des2Title">الباقة الاحترافية</h3><div class="price">129 <small data-i18n="sar">ريال</small></div><ul><li data-i18n="des2f1">3 تصاميم إعلانية × مقاسين</li><li data-i18n="des2f2">نصوص قصيرة + جولتا تعديلات</li></ul></div>
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D８%B7%D9%84%D８%A8%20%D８%A7%D９%84%D９%AA%E7%E6%E5%E4%E3%E2%E1%E0%E9%E7%E6%E5%E4%E3%E2%E1%E0%E9%E7%E6%E5%E4%E3%E2%E1%E0" data-i1 eightn="btnOrderWa">اطلب عبر واتساب</a>
             </article>
@@ -1100,7 +1092,7 @@
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%B7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AA%D9%85%D8%AA%D8%A9%20AUT-02A%20(999%20%D8%B1%D9%8A%D8%A7%D9%84)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
             <article class="plan featured">
-              <span class="badge-featured" data-i18n="mostPopular">الأكثر اختيارًا</span>
+              <span class="badge-featured" data-i18n="mostPopular">الباقة الموصى بها</span>
               <div><small class="code">AUT-02B | Professional</small><h3 data-i18n="aut2Title">الأتمتة الاحترافية</h3><div class="price">1,999 <small data-i18n="sar">ريال</small></div><ul><li data-i18n="aut2f1">حتى 3 مسارات + ربط 5 أدوات</li><li data-i18n="aut2f2">تقارير دورية ولوحة متابعة أساسية</li></ul></div>
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D８%B7%D9%８ل%D８%Aب%20%D８%A7%D９%８ل%D９%AA%E7%E6%E5%E4%E3%E2%E1%E0%E9%E7%E6%E5%E4%E3%E2%E1%E0%E9%E7%E6%E5%E4%E3%E2%E1%E0" data-i1 eightn="btnOrderWa">اطلب عبر واتساب</a>
             </article>
@@ -1121,7 +1113,7 @@
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8I%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9%20(99%20%D8%B1%D9%8I%D8%A7%D9%84/%D8%B4%D9%87%D8%B1)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
             <article class="plan featured">
-              <span class="badge-featured" data-i18n="mostPopular">الأكثر اختيارًا</span>
+              <span class="badge-featured" data-i18n="mostPopular">الباقة الموصى بها</span>
               <div><small class="code">SUP-M02 | Professional</small><h3 data-i18n="sup2Title">الصيانة الاحترافية</h3><div class="price">249 <small data-i18n="sarMonth">ريال/شهر</small></div><ul><li data-i18n="sup2f1">10 تعديلات بسيطة + فحص أمني وأداء</li><li data-i18n="sup2f2">نسخ أسبوعي + 3 ساعات دعم + تقرير</li></ul></div>
               <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/966556158114?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9%20(249%20%D8%B1%D9%8A%D8%A7%D9%84/%D8%B4%D9%87%D8%B1)" data-i18n="btnOrderWa">اطلب عبر واتساب</a>
             </article>
@@ -1180,7 +1172,8 @@
       </div>
     </section>
 
-    <!-- About -->
+    <section class="section" id="portfolio"><span class="section-tag" id="pf-tag">مختبر التجارب</span><h2 id="pf-title">شاهد كيف يمكن أن يبدو الحل</h2><div class="examples-grid"><article class="example-box"><div class="portfolio-art"><svg viewBox="0 0 260 100" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 85V30L45 13H222L242 30V85M20 30H242M45 13V85M222 13V85M65 78V60L80 45H175L194 60V78H65Z"/><circle cx="89" cy="78" r="9"/><circle cx="170" cy="78" r="9"/></svg></div><h3 id="pf-name">مواقع الورش والمقاولات</h3><p class="muted" id="pf-desc">معاينة غير رسمية، معرض أعمال وحاسبة تقديرية. ليست مشروعًا مدفوعًا.</p><a class="btn btn-soft" href="https://madosolutions.github.io/abu-nujood-preview/" target="_blank" rel="noopener" id="pf-open">فتح المعاينة</a></article><article class="example-box"><h3 id="pf-cat">كتالوج باسم نشاطك</h3><p class="muted" id="pf-cat-desc">جرّب إضافة ثلاثة منتجات وحساب الطلب.</p><button class="btn btn-soft" onclick="studioStart('catalog')" id="pf-cat-btn">جرّب الكتالوج</button></article><article class="example-box"><h3 id="pf-data">من بيانات مبعثرة إلى جدول</h3><p class="muted" id="pf-data-desc">جرّب تنظيم عينة من الطلبات محليًا.</p><button class="btn btn-soft" onclick="studioStart('datarescue')" id="pf-data-btn">جرّب تنظيم البيانات</button></article></div></section>
+<!-- About -->
     <section class="section" id="about">
       <div class="detail-panel" style="margin-top:0;">
         <span class="section-tag" data-i18n="abtTag">عنّا</span>
@@ -1202,19 +1195,21 @@
   </footer>
 
   <script>
+function safeGet(k){try{return window.localStorage.getItem(k)}catch(e){return null}}function safeSet(k,v){try{window.localStorage.setItem(k,v)}catch(e){}}
+
     const WA_NUMBER = "966556158114";
     const fmt = (n) => Math.round(n).toLocaleString("en-US");
     const waLink = (msg) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
 
     // Dark / Light Mode Toggle
     const themeToggle = document.getElementById("themeToggle");
-    const savedTheme = localStorage.getItem("mado_theme") || "light";
+    const savedTheme = safeGet("mado_theme") || "light";
     document.documentElement.setAttribute("data-theme", savedTheme);
     themeToggle.textContent = savedTheme === "dark" ? "☀️" : "🌙";
     themeToggle.addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
-      localStorage.setItem("mado_theme", next);
+      safeSet("mado_theme", next);
       themeToggle.textContent = next === "dark" ? "☀️" : "🌙";
     });
 
@@ -1238,7 +1233,7 @@
         sar: "ريال", sarMonth: "ريال/شهر", custom: "مخصص", monthly: "شهرياً",
         viewMore: "عرض الباقات والحاسبة ←", viewDetails: "عرض التفاصيل والباقات ←",
         subPlans: "الباقات والأسعار", subCompare: "مقارنة الباقات", subWebCalc: "احسب تكلفة موقعك", subPreviews: "معرض المعاينات",
-        mostPopular: "الأكثر اختيارًا", launchOffer: "عرض الإطلاق",
+        mostPopular: "الباقة الموصى بها", launchOffer: "عرض الإطلاق",
         btnOrderPkg: "اطلب الباقة عبر واتساب", btnOrderWa: "اطلب عبر واتساب", btnInquireWa: "استفسر عبر واتساب",
         btnSendWeb: "إرسال تفاصيل الموقع عبر واتساب", btnSendCat: "إرسال الطلب عبر واتساب", btnReset: "إعادة ضبط الحاسبة",
         // WEB Tab
@@ -1356,7 +1351,7 @@
         sar: "SAR", sarMonth: "SAR/mo", custom: "Custom", monthly: "monthly",
         viewMore: "View plans & calculator →", viewDetails: "View details & plans →",
         subPlans: "Packages & Pricing", subCompare: "Plan Comparison", subWebCalc: "Estimate Your Website Cost", subPreviews: "Live Previews",
-        mostPopular: "Most Popular", launchOffer: "Launch Offer",
+        mostPopular: "Recommended", launchOffer: "Launch Offer",
         btnOrderPkg: "Order via WhatsApp", btnOrderWa: "Order on WhatsApp", btnInquireWa: "Inquire on WhatsApp",
         btnSendWeb: "Send Website Details on WhatsApp", btnSendCat: "Send Order on WhatsApp", btnReset: "Reset Calculator",
         // WEB Tab
@@ -1459,10 +1454,10 @@
     };
 
     const langToggle = document.getElementById("langToggle");
-    let currentLang = localStorage.getItem("mado_lang") || "ar";
+    let currentLang = safeGet("mado_lang") || "ar";
     function applyLang(lang) {
       currentLang = lang;
-      localStorage.setItem("mado_lang", lang);
+      safeSet("mado_lang", lang);
       document.documentElement.lang = lang;
       document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
       document.title = i18n[lang].pageTitle;
@@ -1592,32 +1587,31 @@
       });
       resize();
 
-      const nodeCount = 90;
-      for (let i = 0; i < nodeCount; i++) {
+      for (let i = 0; i < 80; i++) {
         particles.push({
           x: Math.random() * w,
           y: Math.random() * h,
-          vx: (Math.random() - 0.5) * 0.55,
-          vy: (Math.random() - 0.5) * 0.55,
-          r: Math.random() * 2.2 + 1.2
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: (Math.random() - 0.5) * 0.45,
+          r: Math.random() * 2 + 1.1
         });
       }
 
-      for (let i = 0; i < 32; i++) {
+      for (let i = 0; i < 28; i++) {
         bits.push({
           x: Math.random() * w,
           y: Math.random() * h,
-          vy: -(Math.random() * 0.35 + 0.15),
+          vy: -(Math.random() * 0.3 + 0.12),
           char: Math.random() > 0.5 ? "1" : "0",
           size: Math.floor(Math.random() * 5 + 11),
-          alpha: Math.random() * 0.22 + 0.08
+          alpha: Math.random() * 0.18 + 0.06
         });
       }
 
       function draw() {
         const isDark = document.documentElement.getAttribute("data-theme") === "dark";
         ctx.clearRect(0, 0, w, h);
-        time += 0.018;
+        time += 0.016;
 
         mouse.smoothX += (mouse.targetX - mouse.smoothX) * 0.06;
         mouse.smoothY += (mouse.targetY - mouse.smoothY) * 0.06;
@@ -1645,54 +1639,53 @@
 
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = isDark ? "rgba(56, 189, 248, 0.7)" : "rgba(37, 99, 235, 0.45)";
+          ctx.fillStyle = isDark ? "rgba(56, 189, 248, 0.65)" : "rgba(37, 99, 235, 0.4)";
           ctx.fill();
 
           for (let j = i + 1; j < particles.length; j++) {
             const m = particles[j];
             const d = Math.hypot(p.x - m.x, p.y - m.y);
-            if (d < 145) {
+            if (d < 135) {
               ctx.beginPath();
               ctx.moveTo(p.x, p.y);
               ctx.lineTo(m.x, m.y);
               ctx.strokeStyle = isDark
-                ? `rgba(56, 189, 248, ${(1 - d / 145) * 0.28})`
-                : `rgba(37, 99, 235, ${(1 - d / 145) * 0.16})`;
-              ctx.lineWidth = 0.9;
+                ? `rgba(56, 189, 248, ${(1 - d / 135) * 0.24})`
+                : `rgba(37, 99, 235, ${(1 - d / 135) * 0.14})`;
+              ctx.lineWidth = 0.85;
               ctx.stroke();
             }
           }
           if (mouse.x !== null) {
             const dm = Math.hypot(p.x - mouse.x, p.y - mouse.y);
-            if (dm < 190) {
+            if (dm < 175) {
               ctx.beginPath();
               ctx.moveTo(p.x, p.y);
               ctx.lineTo(mouse.x, mouse.y);
               ctx.strokeStyle = isDark
-                ? `rgba(147, 197, 253, ${(1 - dm / 190) * 0.65})`
-                : `rgba(37, 99, 235, ${(1 - dm / 190) * 0.42})`;
-              ctx.lineWidth = 1.2;
+                ? `rgba(147, 197, 253, ${(1 - dm / 175) * 0.55})`
+                : `rgba(37, 99, 235, ${(1 - dm / 175) * 0.35})`;
+              ctx.lineWidth = 1.1;
               ctx.stroke();
             }
           }
         });
 
-        const count = 44;
-        const totalWidth = Math.min(w * 0.88, 1200);
+        const count = 42;
+        const totalWidth = Math.min(w * 0.86, 1180);
         const startX = (w - totalWidth) / 2;
         const spacing = totalWidth / (count - 1);
         const centerY = h * 0.5 + mouse.smoothY * 0.5;
-        const amplitude = Math.min(h * 0.16, 115);
+        const amplitude = Math.min(h * 0.15, 110);
 
         for (let i = 0; i < count; i++) {
           const progress = i / (count - 1) - 0.5;
           const x = startX + i * spacing + mouse.smoothX * progress;
           const angle = i * 0.36 + time;
-          const tilt = progress * 140;
+          const tilt = progress * 130;
 
           const y1 = centerY + tilt + Math.sin(angle) * amplitude;
           const z1 = Math.cos(angle);
-
           const y2 = centerY + tilt + Math.sin(angle + Math.PI) * amplitude;
           const z2 = Math.cos(angle + Math.PI);
 
@@ -1702,42 +1695,32 @@
               Math.hypot(x - mouse.x, y1 - mouse.y),
               Math.hypot(x - mouse.x, y2 - mouse.y)
             );
-            if (dist < 190) boost = (1 - dist / 190);
+            if (dist < 180) boost = 1 - dist / 180;
           }
 
           ctx.beginPath();
           ctx.moveTo(x, y1);
           ctx.lineTo(x, y2);
-          const lineAlpha = (isDark ? 0.14 : 0.09) + Math.abs(z1) * (isDark ? 0.16 : 0.1) + boost * 0.45;
+          const lineAlpha = (isDark ? 0.12 : 0.08) + Math.abs(z1) * (isDark ? 0.14 : 0.08) + boost * 0.4;
           ctx.strokeStyle = isDark
-            ? (boost > 0.2 ? `rgba(56, 189, 248, ${lineAlpha})` : `rgba(96, 165, 250, ${lineAlpha})`)
+            ? `rgba(96, 165, 250, ${lineAlpha})`
             : `rgba(37, 99, 235, ${lineAlpha})`;
-          ctx.lineWidth = 1.2 + boost * 1.4;
+          ctx.lineWidth = 1.1 + boost * 1.2;
           ctx.stroke();
 
-          const r1 = (z1 + 1.8) * 2.1 + boost * 2.5;
-          const a1 = (isDark ? 0.3 : 0.22) + (z1 + 1) * (isDark ? 0.32 : 0.2) + boost * 0.3;
           ctx.beginPath();
-          ctx.arc(x, y1, r1, 0, Math.PI * 2);
+          ctx.arc(x, y1, (z1 + 1.8) * 2 + boost * 2.2, 0, Math.PI * 2);
           ctx.fillStyle = isDark
-            ? `rgba(96, 165, 250, ${Math.min(a1, 1)})`
-            : `rgba(37, 99, 235, ${Math.min(a1, 0.9)})`;
-          ctx.shadowColor = isDark ? "#38bdf8" : "#2563eb";
-          ctx.shadowBlur = isDark ? (z1 > 0 ? 10 + boost * 12 : boost * 8) : (boost * 8);
+            ? `rgba(96, 165, 250, ${0.28 + (z1 + 1) * 0.3 + boost * 0.28})`
+            : `rgba(37, 99, 235, ${0.22 + (z1 + 1) * 0.2 + boost * 0.25})`;
           ctx.fill();
 
-          const r2 = (z2 + 1.8) * 2.1 + boost * 2.5;
-          const a2 = (isDark ? 0.3 : 0.22) + (z2 + 1) * (isDark ? 0.32 : 0.2) + boost * 0.3;
           ctx.beginPath();
-          ctx.arc(x, y2, r2, 0, Math.PI * 2);
+          ctx.arc(x, y2, (z2 + 1.8) * 2 + boost * 2.2, 0, Math.PI * 2);
           ctx.fillStyle = isDark
-            ? `rgba(52, 211, 153, ${Math.min(a2, 1)})`
-            : `rgba(5, 150, 105, ${Math.min(a2, 0.9)})`;
-          ctx.shadowColor = "#10b981";
-          ctx.shadowBlur = isDark ? (z2 > 0 ? 10 + boost * 12 : boost * 8) : (boost * 8);
+            ? `rgba(52, 211, 153, ${0.28 + (z2 + 1) * 0.3 + boost * 0.28})`
+            : `rgba(5, 150, 105, ${0.22 + (z2 + 1) * 0.2 + boost * 0.25})`;
           ctx.fill();
-
-          ctx.shadowBlur = 0;
         }
 
         requestAnimationFrame(draw);
@@ -1745,5 +1728,114 @@
       draw();
     })();
   </script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), tr=(a,b)=>currentLang==='en'?b:a, esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const goals=[
+['web','◫','أريد حضورًا إلكترونيًا','I need an online presence',499,'موقع إلكتروني','Business website',['لا يوجد موقع','الموقع لا يعرض خدماتي','أحتاج طلبات تسعير'],['No website','Services are not visible','I need quote requests'],['عرض الخدمات','معرض الأعمال','طلب تسعيرة'],['Services','Portfolio','Quote request']],
+['maps','⌖','أريد أن يجدني العملاء بسهولة','Help local customers find me',149,'تحسين Google Maps','Google Maps optimization',['معلومات ناقصة','صور قليلة','صعوبة التواصل'],['Missing details','Few photos','Hard to contact'],['تحديث المعلومات','تنظيم الصور','رابط التقييمات'],['Update details','Organize photos','Review link']],
+['catalog','▦','أريد عرض منتجاتي واستقبال الطلبات','Show products and receive orders',799,'كتالوج إلكتروني','Digital catalog',['إرسال الصور يدويًا','أسعار غير منظمة','طلبات متفرقة'],['Sending photos manually','Unorganized prices','Scattered orders'],['عرض المنتجات','التصنيفات','طلبات واتساب'],['Product display','Categories','WhatsApp orders']],
+['datarescue','▤','أريد تنظيم بياناتي ومبيعاتي','Organize business data',149,'تنظيم وإنقاذ البيانات','Business data rescue',['طلبات مبعثرة','صعوبة معرفة الإجمالي','بيانات مكررة'],['Scattered orders','Hard to calculate totals','Duplicate data'],['جدول منظم','إجمالي المبالغ','مراجعة البيانات'],['Structured table','Totals','Data review']],
+['automation','⇄','أريد توفير الوقت وتقليل العمل اليدوي','Save time and reduce manual work',999,'أتمتة الأعمال','Business automation',['إدخال البيانات المتكرر','نسيان المتابعة','تقارير يدوية'],['Repeated data entry','Missed follow-ups','Manual reports'],['استلام الطلب','تنظيم البيانات','إشعار المسؤول'],['Receive request','Organize data','Notify owner']],
+['design','✧','أريد إعلانًا أكثر احترافية','Create better advertisements',49,'تصميم إعلان','Advertising design',['لا توجد هوية واضحة','إعلان عرض جديد','محتوى غير متناسق'],['Unclear visual style','New promotion','Inconsistent content'],['عنوان الإعلان','هوية بصرية','دعوة للتواصل'],['Headline','Visual style','Call to action']],
+['maintenance','⚙','لدي موقع يحتاج إلى تحسين','Improve an existing website',99,'الصيانة والتحديثات','Website maintenance',['بطء الموقع','روابط معطلة','محتوى قديم'],['Slow website','Broken links','Outdated content'],['فحص الأداء','مراجعة الروابط','تحديث المحتوى'],['Performance review','Link checks','Content updates']]];
+const packages = {
+      web: {
+        tagAr: "WEB | تطوير المواقع", tagEn: "WEB | Website Dev",
+        titleAr: "تصميم وتطوير المواقع الإلكترونية", titleEn: "Website Design & Development",
+        plans: [
+          { code: "WEB-01 | Basic", nameAr: "الموقع التعريفي", nameEn: "Landing Page", price: 499, unit: "once", durAr: "مدة التنفيذ: 1 إلى 3 أيام عمل", durEn: "Delivery: 1 to 3 business days", featsAr: ["صفحة واحدة متجاوبة للجوال والكمبيوتر", "ربط مباشر مع واتساب وGoogle Maps", "دعم فني لمدة 7 أيام"], featsEn: ["1 responsive page for mobile & desktop", "Direct WhatsApp & Google Maps links", "7-day technical support"] },
+          { code: "WEB-02 | Pro", featured: true, nameAr: "موقع الأعمال التفاعلي", nameEn: "Interactive Site", price: 799, unit: "once", durAr: "مدة التنفيذ: 2 إلى 5 أيام عمل", durEn: "Delivery: 2 to 5 business days", featsAr: ["حتى 3 صفحات + معرض صور تفاعلي", "حاسبة تقديرية + نموذج تسعير واتساب", "جولتان تعديلات + دعم 15 يومًا"], featsEn: ["Up to 3 pages + interactive gallery", "Estimator + WhatsApp quote form", "2 revisions + 15-day support"] },
+          { code: "WEB-03 | Advanced", nameAr: "موقع الأعمال المتقدم", nameEn: "Advanced Portal", price: 1499, unit: "once", durAr: "مدة التنفيذ: 5 إلى 10 أيام عمل", durEn: "Delivery: 5 to 10 business days", featsAr: ["حتى 6 صفحات مخصصة + لغتين", "ربط مع Google Sheets وتحليل زيارات", "3 جولات تعديلات + دعم 30 يومًا"], featsEn: ["Up to 6 custom pages + bilingual", "Google Sheets sync & analytics", "3 revisions + 30-day support"] }
+        ]
+      },
+      datarescue: {
+        tagAr: "BDR | تنظيم البيانات", tagEn: "BDR | Data Cleaning",
+        titleAr: "إنقاذ وتنظيم بيانات الأعمال", titleEn: "Business Data Rescue",
+        plans: [
+          { code: "BDR-01 | Starter", featured: true, nameAr: "باقة البداية", nameEn: "Founder Starter", price: 149, unit: "once", durAr: "التسليم: 24 إلى 48 ساعة", durEn: "Delivery: 24 to 48 hours", featsAr: ["تنظيف حتى 300 سجل/طلب", "ملف Excel أو Google Sheets مرتب", "صفحة Summary + Dashboard بسيط"], featsEn: ["Clean up to 300 records/orders", "Structured Excel/Sheets workbook", "Summary + simple KPI Dashboard"] },
+          { code: "BDR-02 | Standard", nameAr: "التنظيف المتقدم", nameEn: "Standard Cleanup", price: 299, unit: "once", durAr: "تحدد حسب حجم البيانات", durEn: "Based on data volume", featsAr: ["دمج أكثر من قناة مبيعات", "تتبع حالات الدفع والمبالغ المعلقة", "لوحة مؤشرات تفاعلية مفصلة"], featsEn: ["Merge multiple sales channels", "Payment & receivables tracking", "Detailed interactive KPI Dashboard"] },
+          { code: "BDR-03 | Monthly", nameAr: "التقارير الدورية", nameEn: "Monthly Reporting", priceTextAr: "مخصص", priceTextEn: "Custom", unit: "mo", durAr: "تحديث شهري مستمر", durEn: "Ongoing monthly updates", featsAr: ["تحديث شهري للبيانات والمبيعات", "تقرير أفضل المنتجات والعملاء", "توصيات عملية شهرية"], featsEn: ["Monthly data & sales updates", "Top products & customers report", "Monthly actionable insights"] }
+        ]
+      },
+      maps: {
+        tagAr: "MAP | التسويق المحلي", tagEn: "MAP | Local SEO",
+        titleAr: "تحسين Google Maps", titleEn: "Google Maps Optimization",
+        plans: [
+          { code: "MAP-01 | Basic", nameAr: "التحسين الأساسي", nameEn: "Basic Optimization", price: 149, unit: "once", durAr: "مدة التنفيذ: 1 إلى 2 يوم عمل", durEn: "Delivery: 1 to 2 business days", featsAr: ["تصحيح الاسم والعنوان والساعات", "إضافة 5 صور + رابط وQR للتقييمات", "تقرير مختصر بالتعديلات"], featsEn: ["Fix name, address & hours", "Add 5 photos + QR review link", "Brief summary report"] },
+          { code: "MAP-02 | Pro", featured: true, nameAr: "التحسين الاحترافي", nameEn: "Pro Optimization", price: 249, unit: "once", durAr: "مدة التنفيذ: 2 إلى 3 أيام عمل", durEn: "Delivery: 2 to 3 business days", featsAr: ["تحليل 3 منافسين + تنظيم الخدمات", "إضافة 15 صورة + 10 ردود مخصصة", "بطاقة QR وتقرير قبل وبعد"], featsEn: ["3 competitor analysis + services", "15 photos + 10 custom replies", "QR card & before/after report"] },
+          { code: "MAP-03 | Monthly", nameAr: "الإدارة الشهرية", nameEn: "Monthly Management", price: 199, unit: "mo", durAr: "متابعة وتقارير شهرية", durEn: "Monthly management & reports", featsAr: ["4 منشورات شهريًا وتحديث البيانات", "إضافة حتى 10 صور", "الرد على 30 مراجعة + تقرير شهري"], featsEn: ["4 monthly posts & updates", "Up to 10 client photos", "Reply to 30 reviews + report"] }
+        ]
+      },
+      catalog: {
+        tagAr: "CAT | التجارة الرقمية", tagEn: "CAT | Digital Commerce",
+        titleAr: "الكتالوج الإلكتروني", titleEn: "Online Product Catalog",
+        plans: [
+          { code: "CAT-01 | Basic", nameAr: "الكتالوج الأساسي", nameEn: "Basic Catalog", price: 799, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["حتى 20 منتجًا و5 تصنيفات", "طلب مباشر عبر واتساب بدون عمولة", "دعم فني 7 أيام"], featsEn: ["Up to 20 products & 5 categories", "Direct WhatsApp ordering (0% fee)", "7-day support"] },
+          { code: "CAT-02 | Pro", featured: true, nameAr: "الكتالوج الاحترافي", nameEn: "Pro Catalog", price: 1299, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["حتى 60 منتجًا + سلة طلبات", "خيارات ألوان ومقاسات وخصومات", "جولتان تعديلات + دعم 15 يومًا"], featsEn: ["Up to 60 products + order cart", "Color/size variants & discounts", "2 revisions + 15-day support"] },
+          { code: "CAT-03 | Advanced", nameAr: "الكتالوج الذكي", nameEn: "Smart Catalog", price: 1999, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["حتى 150 منتجًا و20 تصنيفًا", "ربط مباشر مع Google Sheets", "دعم لغتين + دعم 30 يومًا"], featsEn: ["Up to 150 products & 20 categories", "Live Google Sheets sync", "Bilingual AR/EN + 30-day support"] }
+        ]
+      },
+      design: {
+        tagAr: "DES | التصميم الإعلاني", tagEn: "DES | Graphic Design",
+        titleAr: "التصاميم الإعلانية", titleEn: "Ad & Social Media Designs",
+        plans: [
+          { code: "DES-01 | Basic", nameAr: "التصميم الأساسي", nameEn: "Basic Design", price: 49, unit: "once", durAr: "مدة التنفيذ: 24 إلى 48 ساعة", durEn: "Delivery: 24 to 48 hours", featsAr: ["تصميم إعلان واحد × مقاس واحد", "جولة تعديلات واحدة"], featsEn: ["1 ad design × 1 size", "1 revision round"] },
+          { code: "DES-02 | Pro", featured: true, nameAr: "الباقة الاحترافية", nameEn: "Pro Pack", price: 129, unit: "once", durAr: "مدة التنفيذ: 2 إلى 3 أيام عمل", durEn: "Delivery: 2 to 3 business days", featsAr: ["3 تصاميم إعلانية × مقاسين", "نصوص قصيرة + جولتا تعديلات"], featsEn: ["3 ad designs × 2 sizes", "Short copy + 2 revisions"] },
+          { code: "DES-03 | Campaign", nameAr: "باقة الحملة الإعلانية", nameEn: "Campaign Pack", price: 299, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["8 تصاميم × مقاسين + بنر رئيسي", "3 جولات تعديلات"], featsEn: ["8 designs × 2 sizes + hero banner", "3 revision rounds"] }
+        ]
+      },
+      automation: {
+        tagAr: "AUT | الأتمتة", tagEn: "AUT | Automation",
+        titleAr: "أتمتة الأعمال", titleEn: "Business Automation",
+        plans: [
+          { code: "AUT-02A | Basic", nameAr: "الأتمتة الأساسية", nameEn: "Basic Automation", price: 999, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["مسار عمل واحد + ربط 3 أدوات", "Google Sheets وإشعارات تلقائية"], featsEn: ["1 workflow + 3 connected tools", "Google Sheets & auto alerts"] },
+          { code: "AUT-02B | Pro", featured: true, nameAr: "الأتمتة الاحترافية", nameEn: "Pro Automation", price: 1999, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["حتى 3 مسارات + ربط 5 أدوات", "تقارير دورية ولوحة متابعة"], featsEn: ["Up to 3 workflows + 5 tools", "Scheduled reports & tracking"] },
+          { code: "AUT-02C | Advanced", nameAr: "نظام الأعمال الذكي", nameEn: "Smart System", price: 3499, unit: "once", durAr: "تحدد حسب النطاق", durEn: "Based on scope", featsAr: ["حتى 6 مسارات + ربط 8 أدوات وAPI", "لوحة تحكم وذكاء اصطناعي وتدريب"], featsEn: ["Up to 6 workflows + 8 tools/API", "Control dashboard, AI & training"] }
+        ]
+      },
+      maintenance: {
+        tagAr: "SUP | الدعم الفني", tagEn: "SUP | Support",
+        titleAr: "الصيانة والتحديثات", titleEn: "Maintenance & Updates",
+        plans: [
+          { code: "SUP-M01 | Basic", nameAr: "الصيانة الأساسية", nameEn: "Basic Care", price: 99, unit: "mo", durAr: "دعم وتحديث شهري", durEn: "Monthly support & updates", featsAr: ["فحص أسبوعي + 3 تعديلات بسيطة", "نسخ احتياطي شهري + ساعة دعم"], featsEn: ["Weekly check + 3 minor edits", "Monthly backup + 1 support hr"] },
+          { code: "SUP-M02 | Pro", featured: true, nameAr: "الصيانة الاحترافية", nameEn: "Pro Care", price: 249, unit: "mo", durAr: "دعم وتحديث شهري", durEn: "Monthly support & updates", featsAr: ["10 تعديلات بسيطة + فحص أداء وأمان", "نسخ أسبوعي + 3 ساعات دعم"], featsEn: ["10 minor edits + security check", "Weekly backup + 3 support hrs"] },
+          { code: "SUP-M03 | Advanced", nameAr: "الإدارة المتقدمة", nameEn: "Advanced Care", price: 499, unit: "mo", durAr: "دعم وتحديث شهري", durEn: "Monthly support & updates", featsAr: ["20 تعديلًا بسيطًا + مراقبة آلية", "6 ساعات دعم + تقرير مفصل"], featsEn: ["20 minor edits + auto monitoring", "6 support hrs + detailed report"] }
+        ]
+      }
+    };
+
+const extras={web:[["banner","بنر إضافي","Extra banner",99],["map","تحسين Google Maps","Maps optimization",149],["page","صفحة إضافية","Extra page",99],["lang","لغة إضافية","Extra language",199],["calc","حاسبة تفاعلية","Interactive calculator",149],["sheet","ربط Google Sheets","Google Sheets integration",199]],catalog:[["products","10 منتجات إضافية","10 extra products",49],["banner","بنر إضافي","Extra banner",99],["cart","سلة طلبات","Order cart",249],["lang","لغة إضافية","Extra language",199],["sheet","ربط Google Sheets","Google Sheets integration",399]],maps:[["qr","بطاقة QR مطبوعة","Printed QR card",49],["ad","تصميم إعلان","Ad design",49],["web","موقع تعريفي","Landing page",499]],datarescue:[["map","تحسين Google Maps","Maps optimization",149],["web","موقع تعريفي","Landing page",499]],automation:[["dash","لوحة متابعة إضافية","Extra tracking dashboard",399],["flow","مسار إضافي","Extra workflow",299],["tool","ربط أداة إضافية","Extra integration",199],["bot","بوت تليجرام","Telegram bot",499]],design:[["size","مقاس إضافي","Extra size",15],["banner","بنر إضافي","Extra banner",99],["copy","نص تسويقي إضافي","Extra copy",19]],maintenance:[["page","صفحة إضافية","Extra page",99],["banner","بنر إضافي","Extra banner",99]]};
+function available(){return extras[state.key].filter(a=>!(state.key==='web'&&((a[0]==='calc'&&state.plan>0)||(['lang','sheet'].includes(a[0])&&state.plan===2)))&&!(state.key==='catalog'&&((a[0]==='cart'&&state.plan>0)||(['lang','sheet'].includes(a[0])&&state.plan===2))))}
+function quote(){const p=packages[state.key].plans[state.plan||0], a=available().filter(x=>(state.extras||[]).includes(x[0])), add=a.reduce((s,x)=>s+x[3],0);return {p,a,once:add+(p.unit==='mo'?0:p.price),monthly:p.unit==='mo'?(p.price??null):0}}
+function proof(){const x=g(),i=Number(state.issue),en=currentLang==='en';return `<div class="compare-proof"><div><small>${tr('قبل | التحدي الذي اخترته','Before | Your selected challenge')}</small><strong>${x[en?8:7][i]}</strong><p>${tr('قد تحتاج إلى ترتيب هذه العملية لتسهيل العمل والتواصل.','This process may benefit from better organization.')}</p></div><div><small>${tr('بعد | تصور الحل','After | Proposed solution')}</small><strong>${title()}</strong>${x[en?10:9].map(v=>`<p>✓ ${v}</p>`).join('')}</div></div>`}
+function builder(){const q=quote(),en=currentLang==='en';return `<h3>${tr('ابنِ باقتك بنفسك','Build your own package')}</h3><div class="build-plans">${packages[state.key].plans.map((p,i)=>`<button type="button" class="build-plan ${i===(state.plan||0)?'chosen':''}" data-action="plan${i}"><small>${p.code}</small><strong>${en?p.nameEn:p.nameAr}</strong><b>${(p.price==null?tr('حسب الاتفاق','Custom'):p.price.toLocaleString())} ${tr('ريال','SAR')}${p.unit==='mo'?tr('/شهر','/mo'):''}</b><span class="duration">${en?p.durEn:p.durAr}</span><span>${(en?p.featsEn:p.featsAr).join(' • ')}</span></button>`).join('')}</div><h3>${tr('إضافات اختيارية','Optional add-ons')}</h3><div class="build-plans">${available().map(a=>`<button type="button" data-action="extra${a[0]}" class="build-plan ${(state.extras||[]).includes(a[0])?'chosen':''}">${(state.extras||[]).includes(a[0])?'✓':'＋'} ${en?a[2]:a[1]} · ${a[3]} ${tr('ريال','SAR')}</button>`).join('')}</div><div class="studio-summary"><p>${tr('مدة التنفيذ التقديرية','Estimated delivery')}: <strong>${en?q.p.durEn:q.p.durAr}</strong></p><p>${tr('دفعة واحدة','One-time')}: <strong>${q.once.toLocaleString()} SAR</strong></p><p>${tr('شهريًا','Monthly')}: <strong>${(q.monthly==null?tr('حسب الاتفاق','Custom'):q.monthly.toLocaleString())} SAR</strong></p></div>`}
+
+let state={plan:0,extras:[],step:0,key:'web',name:'',sector:'0',issue:'0',note:'',accent:'#2563eb',title:'',raw:'طلب 1,120,100\nطلب 2,80,80\nطلب 3,150,0',items:[['منتج 1',49],['منتج 2',79],['منتج 3',99]],qty:[0,0,0],tasks:20,mins:5,days:26,rate:30,done:false,checks:[false,false,false],url:'',log:[]};
+const g=()=>goals.find(x=>x[0]===state.key), title=()=>tr(g()[5],g()[6]), name=()=>state.name||tr('نشاطك التجاري','Your business'), sectors=[['ورشة ومقاولات','Workshop / contracting'],['متجر ومنتجات','Retail'],['مطعم ومقهى','Restaurant / cafe'],['مؤسسة خدمات','Services'],['تعليم وتدريب','Education'],['مشروع منزلي','Home business'],['أخرى','Other']];
+function event(k){try{const a=JSON.parse(safeGet('mado_preview_metrics')||'{}');a[k]=(a[k]||0)+1;safeSet('mado_preview_metrics',JSON.stringify(a))}catch(e){}}
+function start(k){state={...state,step:1,key:k,plan:0,extras:[],issue:'0',done:false,qty:[0,0,0],checks:[false,false,false]};event('start');render();$('advisor').scrollIntoView({behavior:'smooth'})}window.studioStart=start;
+const field=(label,key,type='text',val=state[key])=>`<label for="st-${key}">${label}</label><input id="st-${key}" data-field="${key}" type="${type}" ${type==='number'?'min="0" max="100000"':''} value="${esc(val)}" maxlength="100">`;
+const button=(label,action,cls='btn')=>`<button class="${cls}" data-action="${action}" type="button">${label}</button>`;
+function render(){const x=g(), en=currentLang==='en'; $('studio-title').textContent=tr('إيش أكبر تحدي يواجه شغلك الآن؟','What is your biggest business challenge right now?');$('studio-desc').textContent=tr('اكتشف الحل المناسب، وجرّب نتيجة مخصصة لنشاطك قبل طلب الخدمة.','Discover the right solution and try a personalized result before ordering.');$('studio-note').textContent=tr('تجربة مجانية • بدون تسجيل أو دفع','Free preview • no signup or payment');$('studio-skip').textContent=tr('أعرف ما أحتاجه، عرض الخدمات والأسعار','I know what I need ، browse services');$('nav-advisor').textContent=tr('ابدأ تجربتك','Start');$('nav-portfolio').textContent=tr('المعاينات','Demos');for(const [id,a,b] of [['pf-tag','مختبر التجارب','Solution lab'],['pf-title','شاهد كيف يمكن أن يبدو الحل','See what your solution could look like'],['pf-name','مواقع الورش والمقاولات','Workshop websites'],['pf-desc','معاينة غير رسمية، ليست مشروعًا مدفوعًا.','Unofficial concept, not a paid project.'],['pf-open','فتح المعاينة','Open demo'],['pf-cat','كتالوج باسم نشاطك','Your product catalog'],['pf-cat-desc','جرّب إضافة ثلاثة منتجات وحساب الطلب.','Try three products and calculate an order.'],['pf-cat-btn','جرّب الكتالوج','Try catalog'],['pf-data','من بيانات مبعثرة إلى جدول','From scattered data to a table'],['pf-data-desc','جرّب تنظيم عينة من الطلبات محليًا.','Organize sample orders locally.'],['pf-data-btn','جرّب تنظيم البيانات','Try data rescue']])$(id).textContent=tr(a,b);
+$('studio-progress').innerHTML=`<small>${tr('الخطوة','Step')} ${state.step+1} / 4 · ${[tr('الهدف','Goal'),tr('الاحتياج','Needs'),tr('التجربة','Try it'),tr('عرض الحل','Your solution')][state.step]}</small><div class="studio-progress">${[0,1,2,3].map(i=>`<span class="${i<=state.step?'on':''}"></span>`).join('')}</div>`;
+let html='';if(state.step===0){html=`<h2>${tr('اختر هدفك الرئيسي','Choose your main goal')}</h2><div class="goal-grid">${goals.map(y=>`<button class="goal" data-goal="${y[0]}"><span class="goal-icon">${y[1]}</span><span><strong>${en?y[3]:y[2]}</strong><small>${en?y[6]:y[5]}</small></span></button>`).join('')}</div>`}
+if(state.step===1){html=`<h2>${tr('أخبرنا قليلًا عن نشاطك','Tell us about your business')}</h2><p>${title()}</p><div class="studio-fields"><div>${field(tr('اسم النشاط (اختياري)','Business name (optional)'),'name')}</div><div><label>${tr('مجال النشاط','Industry')}</label><select data-field="sector">${sectors.map((a,i)=>`<option value="${i}" ${state.sector==i?'selected':''}>${a[en?1:0]}</option>`).join('')}</select></div></div><label>${tr('ما المشكلة الأقرب لاحتياجك؟','What is your main challenge?')}</label><select data-field="issue">${x[en?8:7].map((v,i)=>`<option value="${i}" ${state.issue==i?'selected':''}>${v}</option>`).join('')}</select><label>${tr('تفاصيل إضافية (اختيارية)','Additional details (optional)')}</label><textarea data-field="note" rows="2" maxlength="500">${esc(state.note)}</textarea><div class="studio-actions">${button(tr('اكتشف الحل وجرّبه','Discover and try solution'),'try')}</div>`}
+if(state.step===2){html=`<h2>${tr('جرّب الحل بنفسك','Try your solution')}</h2><div class="studio-summary"><strong>${tr('بناءً على اختيارك:','Based on your answer:')} ${x[en?8:7][Number(state.issue)]}</strong><p>${tr('نقترح','We suggest')} ${title()} ${tr('لمساعدتك على','to help with')} ${x[en?10:9][Number(state.issue)]}. ${tr('هذه توصية أولية وليست فحصًا فعليًا.','This is a preliminary recommendation, not an actual audit.')}</p></div>${proof()}<div id="trial-fields">${trialFields()}</div><div class="studio-actions">${button(tr('معاينة الجوال / الكمبيوتر','Mobile / desktop preview'),'device','btn btn-soft')}</div><div id="trial-output" class="${state.mobile?'mobile-preview':''}">${trialOutput()}</div><div class="studio-actions">${button(tr('عرض الحل والسعر','View solution and price'),'offer')}</div>`}
+if(state.step===3){html=`<h2>${tr('حل مخصص لنشاطك','Your personalized solution')}</h2><div class="studio-result"><div><strong>${esc(name())} · ${title()}</strong><p>${tr('احتياجك:','Your challenge:')} ${x[en?8:7][Number(state.issue)]}</p>${x[en?10:9].map(a=>`<p>✓ ${a}</p>`).join('')}<p>${esc(state.note)}</p>${builder()}<div class="studio-actions"><a class="btn btn-wa" id="studio-wa" target="_blank" rel="noopener" href="${esc(waLink(message()))}">${tr('راجع الطلب في واتساب','Review request in WhatsApp')}</a>${button(tr('نسخ ملخص الحل','Copy solution brief'),'copy','btn btn-soft')}${button(tr('مقارنة الباقات','Compare packages'),'plans','btn btn-soft')}</div><p id="studio-status" role="status"></p></div><div>${trialOutput()}</div></div>`}
+if(state.step>0)html+=`<div class="studio-actions">${button(tr('رجوع','Back'),'back','btn btn-soft')}${button(tr('ابدأ من جديد','Start over'),'reset','btn btn-soft')}</div>`;$('studio-content').innerHTML=html}
+function trialFields(){switch(state.key){case 'web':case 'design':return `<div class="studio-fields"><div>${field(tr('عنوان العرض','Headline'),'title')}</div><div>${field(tr('لون الهوية','Brand color'),'accent','color')}</div></div>`;case 'catalog':return `<div class="studio-fields">${state.items.map((v,i)=>`<div>${field(tr('اسم المنتج','Product')+' '+(i+1),'item'+i,'text',v[0])}${field(tr('السعر بالريال','Price in SAR'),'price'+i,'number',v[1])}</div>`).join('')}</div>`;case 'datarescue':return `<label>${tr('عينة غير حساسة: اسم الطلب، المبلغ، المدفوع (سطر لكل طلب)','Non-sensitive sample: order, amount, paid (one per line)')}</label><textarea data-field="raw" rows="4" maxlength="2000">${esc(state.raw)}</textarea>`;case 'automation':return `<div class="studio-fields">${field(tr('عمليات يومية','Daily tasks'),'tasks','number')}${field(tr('دقائق لكل عملية','Minutes per task'),'mins','number')}${field(tr('أيام عمل شهريًا','Workdays/month'),'days','number')}${field(tr('قيمة ساعة العمل بالريال','Hourly value in SAR'),'rate','number')}</div>`;default:return `${field(tr('رابط النشاط أو الموقع (اختياري، لا يتم فحصه آليًا)','Business/site URL (optional, not automatically audited)'),'url','url')}<p>${tr('حدد ما تم التحقق منه بنفسك:','Mark what you have verified yourself:')}</p>${g()[currentLang==='en'?10:9].map((v,i)=>`<label class="studio-check"><input type="checkbox" data-check="${i}" ${state.checks[i]?'checked':''}>${v}</label>`).join('')}`}}
+function rows(){return state.raw.split(/\n/).map(l=>l.split(/[,،]/)).filter(a=>a.length===3&&a.every(v=>v.trim())&&Number.isFinite(+a[1])&&Number.isFinite(+a[2])&&+a[1]>=0&&+a[2]>=0&&+a[2]<=+a[1]).map(a=>[a[0].trim(),+a[1],+a[2]])}
+function trialOutput(){let body='',en=currentLang==='en', nm=esc(name());const label=tr('معاينة تفاعلية • بيانات توضيحية','Interactive preview • illustrative data');switch(state.key){case 'web':body=`<div class="preview-banner" style="--preview-accent:${esc(state.accent)}"><small>${esc(sectors[Number(state.sector)][en?1:0])}</small><h3>${nm}</h3><p>${esc(state.title||tr('خدمات تناسب احتياجك','Services tailored to your needs'))}</p></div><div class="preview-products">${g()[en?10:9].map(a=>`<div class="preview-tile">${a}</div>`).join('')}</div>${state.step===2?button(tr('جرّب طلب تسعيرة','Try a quote request'),'simulate','btn btn-soft'):''}${state.done?`<p>${tr('تم تجهيز طلب تجريبي، لم يُرسل.','Sample request prepared, not sent.')}</p>`:''}`;break;case 'design':body=`<div class="preview-banner" style="--preview-accent:${esc(state.accent)};text-align:center;padding:35px 12px"><small>${nm}</small><h3 style="margin:25px 0">${esc(state.title||tr('اكتشف عروضنا الجديدة','Discover our latest offers'))}</h3><strong>${tr('تواصل معنا','Contact us')}</strong><p style="opacity:.6;margin-top:20px">MADO • ${tr('معاينة','PREVIEW')}</p></div>`;break;case 'catalog':body=`<div class="preview-banner"><h3>${nm}</h3><p>${tr('كتالوج المنتجات','Product catalog')}</p></div><div class="preview-products">${state.items.map((a,i)=>`<div class="preview-tile"><div style="height:45px;background:var(--soft);border-radius:8px;margin-bottom:7px;display:grid;place-items:center">▧</div><strong>${esc(a[0])}</strong>${Number(a[1]).toFixed(0)} ${tr('ريال','SAR')}<br>${state.step===2?button('+','add'+i,'btn btn-soft')+button('−','sub'+i,'btn btn-soft'):''}<small> × ${state.qty[i]}</small></div>`).join('')}</div><div class="studio-summary">${tr('إجمالي الطلب','Order total')}: <strong>${state.items.reduce((sum,a,i)=>sum+Number(a[1])*state.qty[i],0).toLocaleString()} ${tr('ريال','SAR')}</strong></div>`;break;case 'datarescue':{const r=rows();body=`<table><thead><tr><th>${tr('الطلب','Order')}</th><th>${tr('المبلغ','Amount')}</th><th>${tr('المدفوع','Paid')}</th><th>${tr('المتبقي','Pending')}</th></tr></thead><tbody>${r.map(a=>`<tr><td>${esc(a[0])}</td><td>${a[1].toLocaleString()}</td><td>${a[2]}</td><td>${a[1]-a[2]}</td></tr>`).join('')}</tbody></table><div class="studio-summary">${r.length} ${tr('سجل صالح','valid rows')} • ${tr('الإجمالي','Total')}: <strong>${r.reduce((a,b)=>a+b[1],0).toLocaleString()}</strong><p>${tr('المحصل','Collected')}: ${r.reduce((a,b)=>a+b[2],0)} SAR • ${tr('المعلق','Pending')}: ${r.reduce((a,b)=>a+b[1]-b[2],0)} SAR</p></div><p>${tr('الأسطر غير الصالحة مستبعدة؛ لا يتم رفع البيانات.','Invalid rows excluded; data is not uploaded.')}</p>`;break}case 'automation':{const h=Math.max(0,state.tasks)*Math.max(0,state.mins)*Math.min(31,Math.max(0,state.days))/60*.8;body=`<div class="preview-products">${g()[en?10:9].map(a=>`<div class="preview-tile">${a}</div>`).join('')}</div><div class="studio-summary"><div class="studio-number">${h.toFixed(1)} h</div>${tr('وقت محتمل توفيره شهريًا بافتراض 80%','Potential monthly hours saved assuming 80%')}<p>${(h*state.rate).toFixed(0)} SAR · ${tr('قيمة الوقت وليست وفرًا نقديًا مضمونًا','Time value, not guaranteed cash savings')}</p></div>${state.step===2?button(tr('محاكاة طلب','Simulate request'),'simulate','btn btn-soft'):''}${state.done?`<p>✓ ${tr('سجل وإشعار تجريبي جاهز، لم يُرسل.','Sample record and notification ready, not sent.')}</p>`:''}`;break}default:body=`<div class="preview-banner"><h3>${nm}</h3><p>${title()}</p></div><p>${tr('قائمة مراجعة ذاتية وليست نتيجة فحص آلي','Self-assessment checklist, not an automated audit')}</p>${g()[en?10:9].map((a,i)=>`<div class="preview-tile">${state.checks[i]?'✓':'○'} ${a}</div>`).join('')}<p>${state.checks.filter(Boolean).length}/3 ${tr('تم التحقق منها ذاتيًا','self-verified')}</p>`}return `<div class="studio-preview"><div class="preview-top"><span>${label}</span><span>● ● ●</span></div><div class="preview-body">${body}</div></div>`}
+function message(){return [tr('طلب حل من Mado Solutions','Mado Solutions inquiry'),name(),sectors[Number(state.sector)][currentLang==='en'?1:0],title(),g()[currentLang==='en'?8:7][Number(state.issue)],state.note,state.url,quote().p.code,tr(quote().p.durAr,quote().p.durEn),quote().a.map(a=>tr(a[1],a[2])).join(', '),tr('دفعة واحدة','One-time')+': '+quote().once+' SAR',tr('شهريًا','Monthly')+': '+(quote().monthly??tr('حسب الاتفاق','Custom'))+' SAR'].filter(Boolean).join('\n')}
+$('studio-content').addEventListener('input',e=>{const k=e.target.dataset.field;if(k){let v=e.target.value;if(k.startsWith('item'))state.items[Number(k.slice(4))][0]=v;else if(k.startsWith('price'))state.items[Number(k.slice(5))][1]=Math.max(0,Math.min(100000,Number(v)||0));else state[k]=e.target.type==='number'?Math.max(0,Math.min(100000,Number(v)||0)):v;}if(e.target.dataset.check!==undefined)state.checks[Number(e.target.dataset.check)]=e.target.checked;if($('trial-output'))$('trial-output').innerHTML=trialOutput()});
+$('studio-content').addEventListener('click',async e=>{const b=e.target.closest('[data-action],[data-goal],#studio-wa');if(!b)return;if(b.id==='studio-wa'){event('whatsapp_click');return}if(b.dataset.goal){start(b.dataset.goal);return}const a=b.dataset.action;if(a==='try'){state.step=2;event('trial')}else if(a==='offer'){state.step=3;event('offer')}else if(a==='device')state.mobile=!state.mobile;else if(a==='back')state.step--;else if(a==='reset'){state.step=0;state.plan=0;state.extras=[];state.name='';state.note='';state.title='';state.url='';state.done=false;state.qty=[0,0,0];state.checks=[false,false,false];state.raw='طلب 1,120,100\nطلب 2,80,80\nطلب 3,150,0';state.items=[['منتج 1',49],['منتج 2',79],['منتج 3',99]];state.accent='#2563eb';state.sector='0';state.tasks=20;state.mins=5;state.days=26;state.rate=30}else if(a.startsWith('plan')){state.plan=Number(a.slice(4));state.extras=(state.extras||[]).filter(id=>available().some(x=>x[0]===id))}else if(a.startsWith('extra')){const id=a.slice(5);state.extras=(state.extras||[]).includes(id)?state.extras.filter(x=>x!==id):[...(state.extras||[]),id]}else if(a==='simulate'){state.done=true;event('simulate')}else if(a.startsWith('add'))state.qty[Number(a.slice(3))]++;else if(a.startsWith('sub'))state.qty[Number(a.slice(3))]=Math.max(0,state.qty[Number(a.slice(3))]-1);else if(a==='plans'){document.querySelector(`[data-target="${state.key}"]`).click();return}else if(a==='copy'){try{await navigator.clipboard.writeText(message());$('studio-status').textContent=tr('تم النسخ','Copied')}catch(e){$('studio-status').textContent=message()}return}render()});
+langToggle.addEventListener('click',()=>render());render();
+function augmentCatalog(){for(const [key,data] of Object.entries(packages)){const tab=document.getElementById('tab-'+key);if(!tab)continue;const en=currentLang==='en';let box=tab.querySelector('.v22-matrix');if(!box){box=document.createElement('div');box.className='v22-matrix';tab.append(box)}const plans=data.plans;box.innerHTML=`<h3 class="sub-heading">${tr('مقارنة الباقات ومدد التنفيذ','Package comparison and delivery')}</h3><div style="overflow:auto"><table><thead><tr><th>${tr('الباقة','Plan')}</th><th>${tr('السعر','Price')}</th><th>${tr('المدة التقديرية','Estimated delivery')}</th><th>${tr('المزايا','Features')}</th></tr></thead><tbody>${plans.map(p=>`<tr><td>${en?p.nameEn:p.nameAr}</td><td>${p.price??tr('حسب الاتفاق','Custom')} ${tr('ريال','SAR')}${p.unit==='mo'?tr('/شهر','/mo'):''}</td><td>${en?p.durEn:p.durAr}</td><td>${(en?p.featsEn:p.featsAr).join(' • ')}</td></tr>`).join('')}</tbody></table></div>`;tab.querySelectorAll('.plan').forEach((card,i)=>{const p=plans[i];if(!p)return;let d=card.querySelector('.v22-duration');if(!d){d=document.createElement('p');d.className='v22-duration';card.querySelector('.price')?.after(d)}d.textContent=en?p.durEn:p.durAr})}}
+augmentCatalog();langToggle.addEventListener('click',augmentCatalog);
+
+})();
+
+</script>
 </body>
 </html>
